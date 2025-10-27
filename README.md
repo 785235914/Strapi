@@ -1,2 +1,2 @@
-# Strapi
-Strapi
+# Strapi-CMS
+Strapi-CMS
